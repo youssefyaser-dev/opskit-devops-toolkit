@@ -1,0 +1,29 @@
+[defaults]
+timeout = 4
+
+[[check]]
+name = "Marketing site"
+url = "https://example.com"
+contains = "Example Domain"
+
+[[check]]
+name = "Docs"
+url = "https://www.iana.org/help/example-domains"
+
+[[check]]
+name = "DNS over TCP"
+type = "tcp"
+host = "1.1.1.1"
+port = 53
+
+[[check]]
+name = "Legacy endpoint"
+url = "https://example.com/legacy-status"
+timeout = 3
+
+[[check]]
+name = "Internal cache"
+type = "tcp"
+host = "127.0.0.1"
+port = 6390
+timeout = 1
