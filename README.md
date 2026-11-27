@@ -2,7 +2,7 @@
 
 Three small operations tools behind one command: service checks, access-log analysis and backup rotation. Each can write a single-file HTML report with light and dark themes that works on a phone. Python standard library only (plus `tomli` on Python 3.10).
 
-![Service status](docs/screenshots/status-light.png)
+![Service status](docs/screenshots/status-dark.png)
 
 ## Commands
 
