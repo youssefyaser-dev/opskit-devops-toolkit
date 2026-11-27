@@ -1,0 +1,12 @@
+[project]
+name = "opskit"
+version = "1.0.0"
+description = "Service checks, access-log analysis and backup rotation with HTML status reports."
+requires-python = ">=3.10"
+dependencies = ["tomli; python_version < '3.11'"]
+
+[project.scripts]
+opskit = "opskit.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
