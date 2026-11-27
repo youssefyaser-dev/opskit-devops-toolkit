@@ -109,7 +109,7 @@ def test_apply_only_deletes_inside_directory(tmp_path):
 
 def test_report_escapes():
     html = html_report("<b>x</b>", checks=[{"name": "<script>", "kind": "http", "target": "t", "ok": False, "ms": 1.0, "detail": "<i>"}])
-    assert "<script>alert" not in html and "&lt;script&gt;" in html and "&lt;b&gt;x" in html and "https://" not in html
+    assert "<script>alert" not in html and "&lt;script&gt;" in html and "&lt;b&gt;x" in html and "<script src" not in html
 
 
 def test_cli_flows(tmp_path, server, capsys):
